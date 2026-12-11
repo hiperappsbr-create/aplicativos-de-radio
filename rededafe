@@ -15,7 +15,7 @@
       "enable_live_badge": false,
       "enable_pulse_effects": true,
       "enable_banners": true,
-      "banner_title": " ",
+      "banner_title": " Dois endereços da nossa igreja  ",
       "enable_album_view": true,
       "enable_album_art": false,
       "enable_metadata": true,
@@ -25,17 +25,14 @@
       "audio_effect_decay": 0.70,
       "banners": [
         {
-          "image_url": "https://i.postimg.cc/rmnQRkWM/imgi-116-c898860df0e01232db3b1a1c941d752f.jpg",
+          "image_url": "https://i.postimg.cc/Bvx5V6cZ/Gemini-Generated-Image-od8gcgod8gcgod8g.jpg",
           "link_url": "https://site-do-patrocinador-1.com"
         },
         {
-          "image_url": "https://i.postimg.cc/rmnQRkWM/imgi-116-c898860df0e01232db3b1a1c941d752f.jpg",
-          "link_url": "https://site-do-patrocinador-2.com"
-        },
-        {
-          "image_url": "https://i.postimg.cc/rmnQRkWM/imgi-116-c898860df0e01232db3b1a1c941d752f.jpg",
+          "image_url": "https://i.postimg.cc/qRwsp55L/Gemini-Generated-Image-jibs2fjibs2fjibs.jpg",
           "link_url": "https://site-do-patrocinador-2.com"
         }
+        
         
       ],
       "social_icons": [
