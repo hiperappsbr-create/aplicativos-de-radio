@@ -10,7 +10,7 @@
       "bg_tint_color": "#130505",
       "bg_tint_opacity": 0.40,
       "live_badge_text": "AO VIVO",
-      "live_badge_color": "#E53935",
+      "live_badge_color": "#130505",
       "live_badge_icon_color": "#FFFFFF",
       "enable_live_badge": true,
       "enable_pulse_effects": true,
