@@ -1,0 +1,75 @@
+{
+  "radios": [
+    {
+      "id": "Rádio Tropiacal Outeiro",
+      "name": "Rede Da Fé",
+      "stream_url": "http://server13.srvsh.com.br:7660stream",
+      "logo_url": "https://i.postimg.cc/tCMYp5vQ/rede-fa-fe.png",
+      "background_url": "https://i.postimg.cc/0y5RXR0m/Radio-Celestial-Fe-Esperanca-e-Amor.png",
+      "accent_color": "#f2f2f2",
+      "bg_tint_color": "#130505",
+      "bg_tint_opacity": 0.60,
+      "live_badge_text": "AO VIVO",
+      "live_badge_color": "#E53935",
+      "live_badge_icon_color": "#FFFFFF",
+      "enable_live_badge": true,
+      "enable_pulse_effects": true,
+      "enable_banners": true,
+      "banner_title": "Nossos Parceiros",
+      "enable_album_view": true,
+      "enable_album_art": true,
+      "enable_metadata": true,
+      "audio_effect": "echo",
+      "audio_effect_intensity": 0.75,
+      "audio_effect_time": 0.75,
+      "audio_effect_decay": 0.70,
+      "banners": [
+        {
+          "image_url": "https://i.postimg.cc/rmnQRkWM/imgi-116-c898860df0e01232db3b1a1c941d752f.jpg",
+          "link_url": "https://site-do-patrocinador-1.com"
+        },
+        {
+          "image_url": "https://i.postimg.cc/rmnQRkWM/imgi-116-c898860df0e01232db3b1a1c941d752f.jpg",
+          "link_url": "https://site-do-patrocinador-2.com"
+        },
+        {
+          "image_url": "https://i.postimg.cc/rmnQRkWM/imgi-116-c898860df0e01232db3b1a1c941d752f.jpg",
+          "link_url": "https://site-do-patrocinador-2.com"
+        }
+        
+      ],
+      "social_icons": [
+        {
+          "icon": "whatsapp",
+          "url": "https://api.whatsapp.com/send?phone=5511979898780"
+        },
+{
+         
+
+          "icon": "instagram",
+          "url": "   "
+        },
+
+{
+          "icon": "youtube",
+          "url": "  "
+        },
+
+{
+          "icon": "tiktok",
+          "url": "   "
+        },
+
+{
+          "icon": "website",
+          "url": "https://player.srvsh.com.br/player-home-page/7660"
+        },
+
+        {
+          "icon": "facebook",
+          "url": " "
+        }
+      ]
+    }
+  ]
+}
