@@ -17,7 +17,7 @@
       "enable_banners": true,
       "banner_title": " ",
       "enable_album_view": true,
-      "enable_album_art": true,
+      "enable_album_art": false,
       "enable_metadata": true,
       "audio_effect": "echo",
       "audio_effect_intensity": 0.75,
