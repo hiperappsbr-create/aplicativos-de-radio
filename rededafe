@@ -3,7 +3,7 @@
     {
       "id": "Rádio Tropiacal Outeiro",
       "name": "Rede Da Fé",
-      "stream_url": "http://server13.srvsh.com.br:7660stream",
+      "stream_url": "http://server13.srvsh.com.br:7660/stream",
       "logo_url": "https://i.postimg.cc/tCMYp5vQ/rede-fa-fe.png",
       "background_url": "https://i.postimg.cc/0y5RXR0m/Radio-Celestial-Fe-Esperanca-e-Amor.png",
       "accent_color": "#f2f2f2",
