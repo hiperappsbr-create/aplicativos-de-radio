@@ -1,6 +1,6 @@
 {
   "stream_url": "https://stm14.voxhd.com.br:12506/stream",
-  "app_name": "Rádio Esperantinopolis",
+  "app_name": "Rádio Nova Aliança",
   "logo_url": "https://i.ibb.co/pj1DK1Jk/Whats-App-Image-2026-12-22-at-14-48-40.jpg",
   "background_url": "https://i.ibb.co/J4yyGjw/fundof.jpg",
   "bg_tint_color": "#040f1c",
@@ -77,7 +77,7 @@
 
     {
       "icon": "instagram",
-      "url": " "
+      "url": "https://www.instagram.com/radionovaalianca1 "
 
         },
 {
@@ -87,12 +87,12 @@
         },
     {
       "icon": "facebook",
-      "url": "  "
+      "url": " https://www.facebook.com/radio.nova.alianca.219101 "
 
         },
     {
       "icon": "website",
-      "url": " "
+      "url": " https://radionovaalianca.audiohd.com.br"
     }
   ]
 }
