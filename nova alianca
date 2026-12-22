@@ -6,7 +6,7 @@
   "use_remote_background": false,
   "bg_tint_color": "#040f1c",
   "bg_tint_opacity": 0.10,
-  "live_badge_text": "ouvindo ao vivo de:",
+  "live_badge_text": "Ao vivo",
   "live_badge_color": "#D8131B",
   "accent_color": "#000d13",
   "autoplay": true,
