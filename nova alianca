@@ -16,6 +16,11 @@
   "enable_album_view": true,
   "banner_interval_ms": 7000,
   "sponsor_label": "Colaboradores",
+
+  "location_text": "RÁDIO NOVA ALIANÇA - ALAGOAS, BRASIL",
+"network_text": "Rádio Nova Aliança, ao vivo pela internet",
+"contact_email": "seuemail@exemplo.com",
+"website_url": "https://radionovaalianca.audiohd.com.br",
   
 "enable_tv": false,
   "tv_url": "",
