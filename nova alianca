@@ -11,6 +11,7 @@
   "accent_color": "#000d13",
   "autoplay": true,
   "enable_banners": false,
+  "use_remote_background": true,
   "enable_social": true,
   "enable_metadata": true,
   "enable_album_art": false,
