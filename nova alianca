@@ -3,10 +3,11 @@
   "app_name": "Rádio Nova Aliança",
   "logo_url": "https://i.ibb.co/cS2H2Tgb/Whats-App-Image-2026-12-22-at-14-48-40.png",
   "background_url": "https://i.ibb.co/Q3t5F8WD/Whats-App-Image-2026-12-22-at-18-12-44.jpg",
+  "use_remote_background": false,
   "bg_tint_color": "#040f1c",
   "bg_tint_opacity": 0.10,
-  "live_badge_text": " Ao Vivo",
-  "live_badge_color": "#09001d",
+  "live_badge_text": "ouvindo ao vivo de:",
+  "live_badge_color": "#D8131B",
   "accent_color": "#000d13",
   "autoplay": true,
   "enable_banners": false,
@@ -18,31 +19,29 @@
   "sponsor_label": "Colaboradores",
 
   "location_text": "RÁDIO NOVA ALIANÇA - ALAGOAS, BRASIL",
-"network_text": "Rádio Nova Aliança, ao vivo pela internet",
-"contact_email": "seuemail@exemplo.com",
-"website_url": "https://radionovaalianca.audiohd.com.br",
-"use_remote_background": false,
-  
-"enable_tv": false,
+  "network_text": "Rádio Nova Aliança, ao vivo pela internet",
+  "contact_email": "seuemail@exemplo.com",
+  "website_url": "https://radionovaalianca.audiohd.com.br",
+
+  "enable_tv": false,
   "tv_url": "",
   "tv_label": "TV Ao Vivo",
 
- 
   "banners": [
     {
       "title": "PATROCINADOR 1",
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": " https://i.ibb.co/pvkGM8xN/anuncie-aqui.png ",
-      "click_url": " "
+      "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
+      "click_url": ""
     },
     {
       "title": "PATROCINADOR 2",
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png ",
+      "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
       "click_url": ""
     },
     {
@@ -51,7 +50,7 @@
       "bg_color": "#FDCB03",
       "text_color": "#000000",
       "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
-      "click_url": "https://"
+      "click_url": ""
     },
     {
       "title": "PATROCINADOR 4",
@@ -59,7 +58,7 @@
       "bg_color": "#FDCB03",
       "text_color": "#000000",
       "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
-      "click_url": " "
+      "click_url": ""
     },
     {
       "title": "",
@@ -70,35 +69,11 @@
       "click_url": "https://youtube.com/"
     }
   ],
+
   "social_icons": [
-    {
-      "icon": "whatsapp",
-      "url": "https://wa.me/558291398530"
-    },
-
-{
-      "icon": "tiktok",
-      "url": "  "
-    },
-
-    {
-      "icon": "instagram",
-      "url": "https://www.instagram.com/radionovaalianca1 "
-
-        },
-{
-      "icon": "youtube",
-      "url": " "
-
-        },
-    {
-      "icon": "facebook",
-      "url": " https://www.facebook.com/radio.nova.alianca.219101 "
-
-        },
-    {
-      "icon": "website",
-      "url": " https://radionovaalianca.audiohd.com.br"
-    }
+    { "icon": "whatsapp", "url": "https://wa.me/558291398530" },
+    { "icon": "instagram", "url": "https://www.instagram.com/radionovaalianca1" },
+    { "icon": "facebook", "url": "https://www.facebook.com/radio.nova.alianca.219101" },
+    { "icon": "website", "url": "https://radionovaalianca.audiohd.com.br" }
   ]
 }
