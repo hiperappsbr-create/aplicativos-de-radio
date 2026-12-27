@@ -1,0 +1,80 @@
+{
+  "radios": [
+    {
+      "id": "Rádio Tropiacal Outeiro",
+      "name": "Radio Gospel Educativa",
+      "stream_url": "https://stream-177.surfernetwork.com/9huttgshsstvv",
+      "logo_url": "https://i.ibb.co/zTCNptdL/2485c629-2856-4876-8ca1-f8c3cffe26ed.jpg",
+      "background_url": "https://i.postimg.cc/xCpm44HP/76eee45f1a325937aa78e6569986a52c.jpg",
+      "accent_color": "#f2f2f2",
+      "bg_tint_color": "#130505",
+      "bg_tint_opacity": 0.70,
+      "live_badge_text": "AO VIVO",
+      "live_badge_color": "#130505",
+      "live_badge_icon_color": "#FFFFFF",
+      "enable_live_badge": false,
+      "enable_pulse_effects": true,
+      "enable_banners": false,
+      "banner_title": " Dois endereços da nossa igreja  ",
+      "enable_album_view": true,
+      "enable_album_art": false,
+      "enable_metadata": true,
+      "audio_effect": "echo",
+      "audio_effect_intensity": 0.75,
+      "audio_effect_time": 0.75,
+      "audio_effect_decay": 0.70,
+      "banners": [
+        {
+          "image_url": "https://i.postimg.cc/Bvx5V6cZ/Gemini-Generated-Image-od8gcgod8gcgod8g.jpg",
+          "link_url": "https://site-do-patrocinador-1.com"
+        },
+        {
+          "image_url": "https://i.postimg.cc/qRwsp55L/Gemini-Generated-Image-jibs2fjibs2fjibs.jpg",
+          "link_url": "https://site-do-patrocinador-2.com"
+        },
+{
+          "image_url": "https://i.postimg.cc/GphHnjbk/Gemini-Generated-Image-fsswapfsswapfssw-(1).jpg",
+          "link_url": "https://site-do-patrocinador-2.com"
+        },
+{
+          "image_url": "https://i.postimg.cc/FKDNb55R/sd.png",
+          "link_url": "https://site-do-patrocinador-2.com"
+        }
+        
+        
+      ],
+      "social_icons": [
+        {
+          "icon": "whatsapp",
+          "url": "https://api.whatsapp.com/send?phone=55"
+        },
+{
+         
+
+          "icon": "instagram",
+          "url": "   "
+        },
+
+{
+          "icon": "youtube",
+          "url": "  "
+        },
+
+{
+          "icon": "tiktok",
+          "url": "   "
+        },
+
+{
+          "icon": "website",
+          "url": "https://web-radio-gospel-educativa.mdn.live/radio-landing/web-radio-gospel-educativa/"
+        },
+
+        {
+          "icon": "facebook",
+          "url": " "
+        }
+      ]
+    }
+  ]
+}
