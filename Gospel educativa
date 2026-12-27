@@ -17,7 +17,7 @@
       "enable_banners": true,
       "banner_title": " Dois endereços da nossa igreja  ",
       "enable_album_view": true,
-      "enable_album_art": false,
+      "enable_album_art": true,
       "enable_metadata": true,
       "audio_effect": "echo",
       "audio_effect_intensity": 0.75,
