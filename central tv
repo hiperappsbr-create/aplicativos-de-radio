@@ -1,15 +1,15 @@
 {
-  "stream_url": "https://cast7.midiazdx.com.br:7050/stream",
-  "app_name": " Music Mix",
-  "logo_url": "https://i.ibb.co/3YmrYKjC/125ccb82-09c6-4354-9ff3-da2ea47555f9.png",
-  "background_url": "https://i.ibb.co/wN3NtN1Z/mu.jpg",
+  "stream_url": "https://stream.zeno.fm/gzqdz5w6ukftv",
+  "app_name": "CENTRAL TV",
+  "logo_url": "https://i.ibb.co/q3C0pGfk/Sem-T-tulo-1.jpg",
+  "background_url": " ",
   "bg_tint_color": "#021821",
-  "bg_tint_opacity": 0.84,
+  "bg_tint_opacity": 0.99,
   "live_badge_text": "AO VIVO",
   "live_badge_color": "#f50202",
   "accent_color": "#000d13",
   "autoplay": true,
-  "enable_banners": true,
+  "enable_banners": false,
   "enable_social": true,
   "enable_recording": true,
   "enable_timer": true,
@@ -23,7 +23,7 @@
   "sponsor_label": "jpdivulgacoesbs",
 
   "enable_tv": true,
-  "tv_url": "https://qrkkg7qqzj.zoeweb.tv/rminacu/_definst_/minacu.stream/chunklist.m3u8",
+  "tv_url": "https://183.giatvcdn.com/ssh101/ssh101/centraltv2026/playlist.m3u8",
   "tv_label": "TV Ao Vivo",
 
   "banners": [
