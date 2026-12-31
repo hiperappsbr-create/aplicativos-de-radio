@@ -10,7 +10,7 @@
   "accent_color": "#000d13",
   "autoplay": true,
   "enable_banners": false,
-  "enable_social": true,
+  "enable_social": false,
   "enable_recording": true,
   "enable_timer": true,
   "enable_volume_bar": true,
