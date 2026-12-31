@@ -1,0 +1,80 @@
+{
+  "stream_url": "https://cast7.midiazdx.com.br:7050/stream",
+  "app_name": " Music Mix",
+  "logo_url": "https://i.ibb.co/3YmrYKjC/125ccb82-09c6-4354-9ff3-da2ea47555f9.png",
+  "background_url": "https://i.ibb.co/wN3NtN1Z/mu.jpg",
+  "bg_tint_color": "#021821",
+  "bg_tint_opacity": 0.84,
+  "live_badge_text": "AO VIVO",
+  "live_badge_color": "#f50202",
+  "accent_color": "#000d13",
+  "autoplay": true,
+  "enable_banners": true,
+  "enable_social": true,
+  "enable_recording": true,
+  "enable_timer": true,
+  "enable_volume_bar": true,
+  "enable_metadata": true,
+  "enable_album_art": false,
+  "enable_album_view": true,
+  "banner_interval_ms": 5000,
+    "autoplay": true,
+  "velocidade_efeitos": 0.3,
+  "sponsor_label": "jpdivulgacoesbs",
+
+  "enable_tv": true,
+  "tv_url": "https://qrkkg7qqzj.zoeweb.tv/rminacu/_definst_/minacu.stream/chunklist.m3u8",
+  "tv_label": "TV Ao Vivo",
+
+  "banners": [
+    {
+      "title": "PATROCINADOR 1",
+      "subtitle": "Clique e fale no WhatsApp",
+      "bg_color": "#FDCB03",
+      "text_color": "#000000",
+      "image_url": "https://i.ibb.co/3yBJ40vL/forrozada.jpg",
+      "click_url": "https://wa.me/5588992216543 "
+    },
+    {
+      "title": "PATROCINADOR 2",
+      "subtitle": "Clique e fale no WhatsApp",
+      "bg_color": "#FDCB03",
+      "text_color": "#000000",
+      "image_url": "https://i.ibb.co/8g8km4Xj/saoromaofm93-3.jpg",
+      "click_url": "https://wa.me/5588981057191"
+    },
+    {
+      "title": "PATROCINADOR 3",
+      "subtitle": "Clique e fale no WhatsApp",
+      "bg_color": "#FDCB03",
+      "text_color": "#000000",
+      "image_url": "https://i.ibb.co/0RtQ7NZc/webjaguarcomunicacoes.jpg",
+      "click_url": "https://wa.me/5588996674060"
+    },
+ {
+      "title": "PATROCINADOR 4",
+      "subtitle": "Clique e fale no WhatsApp",
+      "bg_color": "#FDCB03",
+      "text_color": "#000000",
+      "image_url": "https://i.ibb.co/LzDDLjqq/4170efbd-f29d-4dab-aec0-78bb1626a85b.jpg",
+      "click_url": "https://machovei.com.br/#ao-vivo"
+    },
+   
+   
+  ],
+
+  "social_icons": [
+    {
+      "icon": "whatsapp",
+      "url": "https://wa.me/5588988553032"
+    },
+   {
+      "icon": "youtube",
+      "url": "https://www.youtube.com/@musicmixnet"
+    },
+    {
+      "icon": "website",
+      "url": "https://player.midiazdx.com.br/player-app-multi-plataforma/7050?app-multi=1773258333"
+    }
+]
+}
