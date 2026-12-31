@@ -12,7 +12,7 @@
   "enable_banners": false,
   "enable_social": true,
   "enable_recording": true,
-  "enable_timer": false,
+  "enable_timer": true,
   "enable_volume_bar": true,
   "enable_metadata": true,
   "enable_album_art": false,
