@@ -20,7 +20,7 @@
   "banner_interval_ms": 5000,
     "autoplay": true,
   "velocidade_efeitos": 0.3,
-  "sponsor_label": "jpdivulgacoesbs",
+  "sponsor_label": "ANUNCIE AQUI",
 
   "enable_tv": true,
   "tv_url": "https://183.giatvcdn.com/ssh101/ssh101/centraltv2026/playlist.m3u8",
