@@ -32,7 +32,7 @@
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.ibb.co/3yBJ40vL/forrozada.jpg",
+      "image_url": "https://i.ibb.co/5W2HWppM/images.png",
       "click_url": "https://wa.me/5588992216543 "
     },
     {
@@ -40,7 +40,7 @@
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.ibb.co/8g8km4Xj/saoromaofm93-3.jpg",
+      "image_url": "https://i.ibb.co/5W2HWppM/images.png",
       "click_url": "https://wa.me/5588981057191"
     },
     {
@@ -48,7 +48,7 @@
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.ibb.co/0RtQ7NZc/webjaguarcomunicacoes.jpg",
+      "image_url": "https://i.ibb.co/5W2HWppM/images.png",
       "click_url": "https://wa.me/5588996674060"
     },
  {
@@ -56,7 +56,7 @@
       "subtitle": "Clique e fale no WhatsApp",
       "bg_color": "#FDCB03",
       "text_color": "#000000",
-      "image_url": "https://i.ibb.co/LzDDLjqq/4170efbd-f29d-4dab-aec0-78bb1626a85b.jpg",
+      "image_url": "https://i.ibb.co/5W2HWppM/images.png",
       "click_url": "https://machovei.com.br/#ao-vivo"
     },
    
@@ -66,15 +66,15 @@
   "social_icons": [
     {
       "icon": "whatsapp",
-      "url": "https://wa.me/5588988553032"
+      "url": "https://wa.me/55"
     },
    {
       "icon": "youtube",
-      "url": "https://www.youtube.com/@musicmixnet"
+      "url": "https://www.youtube.com/"
     },
     {
       "icon": "website",
-      "url": "https://player.midiazdx.com.br/player-app-multi-plataforma/7050?app-multi=1773258333"
+      "url": "https://"
     }
 ]
 }
