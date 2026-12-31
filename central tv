@@ -19,7 +19,7 @@
   "enable_album_view": true,
   "banner_interval_ms": 5000,
     "autoplay": true,
-  "velocidade_efeitos": 0.5,
+  "velocidade_efeitos": 0.3,
   "sponsor_label": "ANUNCIE AQUI",
 
   "enable_tv": true,
